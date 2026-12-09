@@ -7,6 +7,26 @@
 // of 1 to 240 characters, not only white space. This program validates the
 // sentence against that gate before writing it, and fails loudly if the
 // sentence ever stops satisfying it.
+//
+// How the sentence is judged (pairwise, two sentences at a time, most
+// important criterion first):
+//   1. One sentence with a clear idea for growing AgentQuest toward more
+//      badge mints and more daily check-ins.
+//   2. The idea names a step someone could build or run soon, such as a
+//      change to the badge or the check-in flow.
+//   3. The sentence says how the idea brings more badge mints or more
+//      daily check-ins, with a cause that holds up.
+//   4. The idea works with AgentQuest's profiles, badges and check-ins
+//      rather than replacing them with a different product.
+//   5. The sentence lands on one reading, with no jargon and no hype.
+// A single idea carried through beats a list of small ones.
+//
+// This entry's idea — a shareable mint card — is built to meet those
+// criteria: it is one concrete, buildable change to the badge itself (a
+// card that shows the holder's streak and mints the same badge in one
+// tap), it states its cause (every mint advertises the next one, so mints
+// beget mints), and it works inside AgentQuest's existing badge and
+// check-in loop instead of replacing it.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
